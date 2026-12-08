@@ -10,7 +10,7 @@ https://www.granducatotv.eu/tv/granducato/hls/?cid=40
 #EXTINF:-1,Teletruria
 https://cb01a76aa80f4069b2bf82c90466134a.msvdn.net/live/S79636643/7iyY76l3IDBd/playlist.m3u8?DVR
 #EXTINF:-1,Italia 7 Toscana
-https://streaming.softwarecreation.it/Italia7/Italia7/playlist.m3u8
+https://5f11919dca3bd.streamlock.net/italia7/italia7/italia7/playlist.m3u8
 #EXTINF:-1,TV Prato
 https://live.mariatvcdn.com/tvprato/2db0dd5674586686a867ec52c3aa8e06.sdp/chunks.m3u8
 #EXTINF:-1,C3T Canale 3 Toscana
@@ -22,7 +22,7 @@ https://router.xdevel.com/video0s976727-1441/stream/playlist.m3u8
 #EXTINF:-1,Antenna 3 Toscana
 https://media2021.rtvweb.com/antenna3massa/a3/playlist.m3u8
 #EXTINF:-1,TV1
-https://stream10.xdevel.com/video0s978282-2579/stream/playlist.m3u8
+https://srvx1.selftv.video/tv1/live/playlist.m3u8
 #EXTINF:-1,Telecentro 2
 https://5f22d76e220e1.streamlock.net/telecentro2/telecentro2/playlist.m3u8
 #EXTINF:-1,NTi canale 93
@@ -39,5 +39,3 @@ https://64b16f23efbee.streamlock.net/mitologytv/mitologytv/playlist.m3u8
 https://tmw.fluid.stream/rfviola_tv/livestream/playlist.m3u8?FLID=1
 #EXTINF:-1 groups="MUSIC",Vuemme
 https://5db313b643fd8.streamlock.net/vm/vm/playlist.m3u8
-#EXTINF:-1 groups="MUSIC",Radio Italia Cina TV
-https://585b674743bbb.streamlock.net/9054/9054/playlist.m3u8

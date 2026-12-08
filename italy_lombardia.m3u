@@ -1,4 +1,10 @@
 #EXTM3U
+#EXTINF:-1,Telelombardia
+https://cb0b3a0b3ff844c895cb6b3b3857d250.msvdn.net/live/S63717959/byRasW9zKG7M/playlist.m3u8
+#EXTINF:-1,Antenna 3
+https://69d13b8719f84a4ab08d78fb55835c83.msvdn.net/live/S18560563/efjhfc0brANp/playlist.m3u8
+#EXTINF:-1,Top Calcio 24
+https://9073d16bd4474fe1ab6625d551a686e9.msvdn.net/live/S30879279/dP3fXYZZlNUe/playlist.m3u8
 #EXTINF:-1,Telecity Lombardia
 https://64b16f23efbee.streamlock.net/telecitylombardia/telecitylombardia/playlist.m3u8
 #EXTINF:-1,Espansione TV
@@ -15,22 +21,22 @@ https://3177cee185284d2990021eccc8b06ae6.msvdn.net/live/S64637685/c2e0XXmwILE9/p
 https://1aadf145546f475282c5b4e658c0ac4b.msvdn.net/live/324149/hlbAWtl/playlist.m3u8
 #EXTINF:-1,Telenova
 https://64b16f23efbee.streamlock.net/telenova/telenova/playlist.m3u8
-#EXTINF:-1,Cremona 1
+#EXTINF:-1,CR1
 https://cdn2.streamshow.it/cloud-cremona1/cremona1/playlist.m3u8
 #EXTINF:-1,Milano Pavia TV
-http://wms.shared.streamshow.it/telepavia/telepavia/playlist.m3u8
+https://load-balancer.azotosolutions.com/cdnedge42/smil:live42.smil/playlist.m3u8
 #EXTINF:-1,Lombardia TV 80
 https://5db313b643fd8.streamlock.net/lmbiatv/lmbiatv/playlist.m3u8
 #EXTINF:-1,TeleBoario
 https://router.xdevel.com/video0s976425-1205/stream/playlist_dvr.m3u8
 #EXTINF:-1,Telereporter
-https://5f22d76e220e1.streamlock.net/telereporter/telereporter/playlist.m3u8
+https://64b16f23efbee.streamlock.net/telereporter/telereporter/playlist.m3u8
 #EXTINF:-1,Più Valli TV
 https://5db313b643fd8.streamlock.net/piuvallitv/piuvallitv/playlist.m3u8
 #EXTINF:-1,Antenna 2
 https://58f12ffd2447a.streamlock.net/Antenna2/livestream/playlist.m3u8
 #EXTINF:-1,Italia 8 Prestige
-https://5f22d76e220e1.streamlock.net/italia8prestige/italia8prestige/playlist.m3u8
+https://64b16f23efbee.streamlock.net/italia8prestige/italia8prestige/playlist.m3u8
 #EXTINF:-1,Rete 55
 https://live1.giocabet.tv/stream/6/index.m3u8
 #EXTINF:-1,TSN TeleSondrioNews
@@ -47,6 +53,8 @@ https://stream1.xdevel.com/video0s975770-326/stream/playlist.m3u8
 https://59d7d6f47d7fc.streamlock.net/elivebresciatv/elivebresciatv/playlist.m3u8
 #EXTINF:-1,Tele Mantova
 https://5ce9406b73c33.streamlock.net/TeleMantova/livestream/playlist.m3u8
+#EXTINF:-1,Milanow
+https://4d8f8670a1d64cfeb09f6badc720133f.msvdn.net/live/S12411420/04D5839Y75DK/playlist.m3u8
 #EXTINF:-1 groups="MUSIC",Radio Studio Più
 https://5a1178b42cc03.streamlock.net/studiopiutv/studiopiutv/playlist.m3u8
 #EXTINF:-1 groups="MUSIC",Radio 51 TV
@@ -57,4 +65,3 @@ https://stream9.xdevel.com/video0s976574-1330/stream/playlist.m3u8
 https://585b674743bbb.streamlock.net/9050/9050/playlist.m3u8
 #EXTINF:-1  groups="MUSIC",Radio 60 70 80
 https://5a1178b42cc03.streamlock.net/607080stream/607080stream/playlist.m3u8
-

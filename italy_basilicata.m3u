@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTINF:-1,La Nuova TV
-https://5dcabf026b188.streamlock.net/lanuovatvbas/livestream/playlist.m3u8
+https://play.video.serverroom.net/lanuovatvbas/livestream/playlist.m3u8
 #EXTINF:-1,Le Cronache
 https://lorenzocarbone.me/hls/cronache.m3u8
 #EXTINF:-1 groups="MUSIC",Radio Carina TV
-https://samson.streamerr.co:8081/carinatv/index.m3u8
+https://57068da1deb21.streamlock.net/radiocarina/radiocarina/playlist.m3u8

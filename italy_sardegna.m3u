@@ -1,6 +1,6 @@
 #EXTM3U
 #EXTINF:-1,Odeon Sardegna
-https://streaming.softwarecreation.it/Odeon24SA/Odeon24SA/playlist.m3u8
+https://5f11919dca3bd.streamlock.net/odeon24sa/_definst_/odeon24sa/playlist.m3u8
 #EXTINF:-1,TCS TeleCostaSmeralda
 https://7e1cc2454f2242afabe05cc0a2f483cd.msvdn.net/tcs_live/tcs/tcs/playlist.m3u8
 #EXTINF:-1,Sardegna 1
@@ -9,5 +9,5 @@ https://7e1cc2454f2242afabe05cc0a2f483cd.msvdn.net/live/S30721796/ZS3Xu8mn5f0J/p
 https://cdn.uno4.it/index.m3u8
 #EXTINF:-1,SUPERTV ARISTANIS
 https://video2.azotosolutions.com:1936/supertvoristano/supertvoristano/playlist.m3u8
-#EXTINF:-1 groups="MUSIC",Radio Iglesias Sardegna
-https://59d7d6f47d7fc.streamlock.net/visualradio/visualradio/playlist.m3u8
+#EXTINF:-1 groups="MUSIC",Visual Radio
+https://183.giatvcdn.com/ssh101/ssh101/vr2026/playlist.m3u8

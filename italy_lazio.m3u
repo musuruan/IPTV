@@ -2,15 +2,15 @@
 #EXTINF:-1,Canale 10 Ostia
 https://nrvideo1.newradio.it/desxcerbht/desxcerbht/playlist.m3u8
 #EXTINF:-1,Gold TV Roma
-https://streaming.softwarecreation.it/GoldTv/GoldTv/playlist.m3u8
+https://5f11919dca3bd.streamlock.net/goldtv/_definst_/goldtv/playlist.m3u8
 #EXTINF:-1,Teleuniverso
 https://stream.ets-sistemi.it:19360/teleuniverso/teleuniverso.m3u8
 #EXTINF:-1,Laziotv
-https://streaming.softwarecreation.it/LazioTv/LazioTv/playlist.m3u8
+https://5f11919dca3bd.streamlock.net/laziotv/_definst_/laziotv/playlist.m3u8
 #EXTINF:-1,T9
-https://streaming.softwarecreation.it/tnove/tnove/playlist.m3u8
+https://5f11919dca3bd.streamlock.net/tnove/_definst_/tnove/playlist.m3u8
 #EXTINF:-1,Teleregione
-https://streaming.softwarecreation.it/TR118/TR118/playlist.m3u8
+https://5f11919dca3bd.streamlock.net/teleregione74/_definst_/teleregione74/playlist.m3u8
 #EXTINF:-1,TRL
 https://5db313b643fd8.streamlock.net/TRL/TRL/playlist.m3u8
 #EXTINF:-1,Teleitalia 41
@@ -18,17 +18,17 @@ https://streaming.softwarecreation.it/teleitalia/teleitalia/playlist.m3u8
 #EXTINF:-1,Extra TV
 https://rst2.saiuzwebnetwork.it:8081/extratvlive/index.m3u8
 #EXTINF:-1,Teleambiente
-https://5f22d76e220e1.streamlock.net/teleambiente2024/teleambiente2024/playlist.m3u8
+https://64b16f23efbee.streamlock.net/teleambiente3/teleambiente3/playlist.m3u8
 #EXTINF:-1,Canale 21 Extra
-https://0ff9dd7fe9b64bc08a5fc4ed525454c3.msvdn.net/live/S38994111/B7j0ql4XaZtE/playlist.m3u8
+https://ch21extra-cdn.encoders.immergo.tv/master.m3u8
 #EXTINF:-1,Rete Oro
 https://5926fc9c7c5b2.streamlock.net/9094/9094/playlist.m3u8
 #EXTINF:-1,Telegolfo
 https://nrvideo1.newradio.it:1936/vmbjrayngd/vmbjrayngd/playlist.m3u8
 #EXTINF:-1,TeleTusciaSabina 2000
 https://streaming.ts2000tv.it:30443/ts2000tv/ts2000tv/playlist.m3u8
-#EXTINF:-1 groups="MUSIC",Radio Immagine TV
-https://media.velcom.it:8081/radioimmaginetv/index.fmp4.m3u8
+#EXTINF:-1 groups="MUSIC",Radio Latina TV
+https://media.velcom.it:8081/radiolatinatv/index.fmp4.m3u8
 #EXTINF:-1 groups="MUSIC",StandbyTV
 https://5926fc9c7c5b2.streamlock.net/standbytv/standbytv/playlist.m3u8
 #EXTINF:-1 groups="MUSIC",Radio Mambo TV

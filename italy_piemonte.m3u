@@ -2,11 +2,11 @@
 #EXTINF:-1,Telecity Piemonte
 https://64b16f23efbee.streamlock.net/telecitypiemonte/telecitypiemonte/playlist.m3u8
 #EXTINF:-1,Telecupole
-https://d4k.it/hls/live2/live.m3u8
+https://load-balancer.azotosolutions.com/cdnedge40/telecupole/playlist.m3u8
 #EXTINF:-1,GRP VeraTV
 https://webstream.multistream.it/memfs/a3195c96-f884-4c74-924f-2648814fc0b5.m3u8
 #EXTINF:-1,Primantenna
-https://5f22d76e220e1.streamlock.net/primantenna14/primantenna14/playlist.m3u8
+https://64b16f23efbee.streamlock.net/primantenna14/primantenna14/playlist.m3u8
 #EXTINF:-1,Sesta Rete
 https://stream10.xdevel.com/video0s977089-1792/stream/playlist.m3u8
 #EXTINF:-1,VCO Azzurra TV
@@ -23,6 +23,8 @@ https://wb.top-ix.org/redirect/avtvlive/telebiella/streaming?type=m3u8
 https://5926fc9c7c5b2.streamlock.net/9078/9078/playlist.m3u8
 #EXTINF:-1,TeleRitmo
 https://wb.top-ix.org/redirect/avtvlive/teleritmo/streaming?type=m3u8
+#EXTINF:-1,Motori TV
+https://64b16f23efbee.streamlock.net/servizio01/servizio01/playlist.m3u8
 #EXTINF:-1 groups="MUSIC",RBE-TV
 https://5f22d76e220e1.streamlock.net/rbetv/rbetv/playlist.m3u8
 #EXTINF:-1 groups="MUSIC",Radio 4 You TV
@@ -33,5 +35,3 @@ https://5926fc9c7c5b2.streamlock.net/9108/9108/playlist.m3u8
 https://load-balancer.azotosolutions.com/cdnedge5/smil:live5.smil/playlist.m3u8
 #EXTINF:-1 groups="MUSIC",LOVE MUSIC
 https://d4k.it/hls/live1/live.m3u8
-#EXTINF:-1,Motori TV
-https://5f22d76e220e1.streamlock.net/servizio01/servizio01/playlist.m3u8

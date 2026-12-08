@@ -2,9 +2,9 @@
 #EXTINF:-1 tvg-id="Rai1.it" tvg-chno="1",Rai 1
 https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=2606803&output=23
 #EXTINF:-1 tvg-id="Rai2.it" tvg-chno="2",Rai 2
-http://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=308718&output=23
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=308718&output=23
 #EXTINF:-1 tvg-id="Rai3.it" tvg-chno="3",Rai 3
-http://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=308709&output=23
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=308709&output=23
 #EXTINF:-1 tvg-id="Rete4.it" tvg-chno="4",Rete 4
 https://live02-seg.msf.cdn.mediaset.net/live/ch-r4/r4-clr.isml/index.m3u8
 #EXTINF:-1 tvg-id="Canale5.it" tvg-chno="5",Canale 5
@@ -12,23 +12,23 @@ https://live02-seg.msf.cdn.mediaset.net/live/ch-c5/c5-clr.isml/index.m3u8
 #EXTINF:-1 tvg-id="Italia1.it" tvg-chno="6",Italia 1
 https://live02-seg.msf.cdn.mediaset.net/live/ch-i1/i1-clr.isml/index.m3u8
 #EXTINF:-1 tvg-id="La7.it" tvg-chno="7",La 7
-https://d3749synfikwkv.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-74ylxpgd78bpb/Live.m3u8
+https://d3k8wzt41aflvx.cloudfront.net/LA7HD/Live.m3u8
 #EXTINF:-1 tvg-id="Tv8.it" tvg-chno="8",TV8
 https://www.mytivu.it/Application/Channels/TV8.php?m3u8
 #EXTINF:-1 tvg-id="Nove.it" tvg-chno="9",Nove
-https://amg16146-wbdi-amg16146c1-samsung-it-1831.playouts.now.amagi.tv/playlist/amg16146-warnerbrosdiscoveryitalia-nove-samsungit/playlist.m3u8
+https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/NOVE/CMAF/index.m3u8
 #EXTINF:-1 tvg-id="20Mediaset.it" tvg-chno="20",20 Mediaset
 https://live02-seg.msf.cdn.mediaset.net/live/ch-lb/lb-clr.isml/index.m3u8
 #EXTINF:-1 tvg-id="Rai4.it" tvg-chno="21",Rai 4
-http://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746966&output=23
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746966&output=23
 #EXTINF:-1 tvg-id="Iris.it" tvg-chno="22" group-title="MOVIES",Iris
 https://live02-seg.msf.cdn.mediaset.net/live/ch-ki/ki-clr.isml/index.m3u8
 #EXTINF:-1 tvg-id="Rai5.it" tvg-chno="23",Rai 5
-http://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=395276&output=23
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=395276&output=23
 #EXTINF:-1 tvg-id="RaiMovie.it" tvg-chno="24" group-title="MOVIES",Rai Movie
-http://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=747002&output=23
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=747002&output=23
 #EXTINF:-1 tvg-id="RaiPremium.it" tvg-chno="25" group-title="ENTERTAINMENT",Rai Premium
-http://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746992&output=23
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746992&output=23
 #EXTINF:-1 tvg-id="Cielo.it" tvg-chno="26",Cielo
 https://hlslive-web-gcdn-skycdn-it.akamaized.net/TACT/11219/cieloweb/master.m3u8?hdnts=st=1764666351~exp=1829466206~acl=/*~hmac=b0e9165b6c55027903ad103c8219f363d8765eb300c0d9a339e9767fc3509556
 #EXTINF:-1 tvg-id="Twentyseven.it" tvg-chno="27" group-title="MOVIES",27 Twentyseven
@@ -40,21 +40,21 @@ https://d15umi5iaezxgx.cloudfront.net/LA7D/CLN/HLS-B/Live_1280x720_.m3u8
 #EXTINF:-1 tvg-id="LA5.it" tvg-chno="30",La 5
 https://live02-seg.msf.cdn.mediaset.net/live/ch-ka/ka-clr.isml/index.m3u8
 #EXTINF:-1 tvg-id="RealTime.it" tvg-chno="31",Real Time
-https://d3562mgijzx0zq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-kizqtzpvvl3i8/Realtime_IT.m3u8
+https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/REALTIME/CMAF/index.m3u8
 #EXTINF:-1 tvg-id="QVC.it" tvg-chno="32" group-title="SHOPPING",QVC
 https://qrg.akamaized.net/hls/live/2017383/lsqvc1it/master.m3u8
 #EXTINF:-1 tvg-id="FoodNetwork.it" tvg-chno="33",Food Network
-https://dk3okdd5036kz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-o4pw0nc02sthz/Foodnetwork_IT.m3u8
+https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/FOODNETWORK/CMAF/index.m3u8
 #EXTINF:-1 tvg-id="Cine34.it" tvg-chno="34" group-title="MOVIES",Cine 34
 https://live02-seg.msf.cdn.mediaset.net/live/ch-b6/b6-clr.isml/index.m3u8
 #EXTINF:-1 tvg-id="Focus.it" tvg-chno="35",Focus
 https://live02-seg.msf.cdn.mediaset.net/live/ch-fu/fu-clr.isml/index.m3u8
 #EXTINF:-1 tvg-id="RTL102.5TV.it" tvg-chno="36" group-title="MUSIC",RTL 102.5 TV
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/playlist.m3u8
-#EXTINF:-1 tvg-id="WarnerTV.it" tvg-chno=37",Warner TV
-https://d24aqelmrau4kx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-l1oas691aj7p2/WBTV_IT.m3u8
+#EXTINF:-1 tvg-id="WarnerTV.it" tvg-chno=37",Discovery
+https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8
 #EXTINF:-1 tvg-id="Giallo.it" tvg-chno="38",Giallo
-https://d9fqo6nfqlv2h.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ulukbrgm1n3yb/Giallo_IT.m3u8
+https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/GIALLO/CMAF/index.m3u8
 #EXTINF:-1 tvg-id="TopCrime.it" tvg-chno="39",Top Crime
 https://live02-seg.msf.cdn.mediaset.net/live/ch-lt/lt-clr.isml/index.m3u8
 #EXTINF:-1 tvg-id="Boing.it" tvg-chno="40" group-title="FAMILY_KIDS",Boing
@@ -62,9 +62,9 @@ https://live02-seg.msf.cdn.mediaset.net/live/ch-kb/kb-clr.isml/index.m3u8
 #EXTINF:-1 tvg-id="K2.it" tvg-chno="41" group-title="FAMILY_KIDS",K2
 https://d1pmpe0hs35ka5.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-39hsskpppgf72/K2_IT.m3u8
 #EXTINF:-1 tvg-id="RaiGulp.it" tvg-chno="42" group-title="FAMILY_KIDS",Rai Gulp
-http://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746953&output=23
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746953&output=23
 #EXTINF:-1 tvg-id="RaiYoyo.it" tvg-chno="43" group-title="FAMILY_KIDS",Rai Yoyo
-http://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746899&output=23
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746899&output=23
 #EXTINF:-1 tvg-id="Frisbee.it" tvg-chno="44" group-title="FAMILY_KIDS",Frisbee
 https://d6m7lubks416z.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-zmbstsedxme9s/Frisbee_IT.m3u8
 #EXTINF:-1 tvg-id="Cartoonito.it" tvg-chno="46" group-title="FAMILY_KIDS",Cartoonito
@@ -72,7 +72,7 @@ https://live02-seg.msf.cdn.mediaset.net/live/ch-la/la-clr.isml/index.m3u8
 #EXTINF:-1 tvg-id="Super!.it" tvg-chno="47" group-title="FAMILY_KIDS",Super!
 https://495c5a85d9074f29acffeaea9e0215eb.msvdn.net/super/super_main/super_main_hbbtv/playlist.m3u8
 #EXTINF:-1 tvg-id="RaiNews.it" tvg-chno="48" group-title="NEWS",Rai News 24
-http://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=1&output=23
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=1&output=23
 #EXTINF:-1 tvg-id="Italia2.it" tvg-chno="49",Italia 2
 https://live02-seg.msf.cdn.mediaset.net/live/ch-i2/i2-clr.isml/index.m3u8
 #EXTINF:-1 tvg-id="SkyTG24.it" tvg-chno="50" group-title="NEWS",Sky TG24
@@ -80,31 +80,33 @@ https://www.mytivu.it/Application/Channels/SkyTG24.php?m3u8
 #EXTINF:-1 tvg-id="Tgcom24.it" tvg-chno="51" group-title="NEWS",TGCOM24
 https://live02-seg.msf.cdn.mediaset.net/live/ch-kf/kf-clr.isml/index.m3u8
 #EXTINF:-1 tvg-id="DMAX.it" tvg-chno="52",DMAX
-https://d2j2nqgg7bzth.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-02k1gv1j0ufwn/DMAX_IT.m3u8
+https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DMAX/CMAF/index.m3u8
 #EXTINF:-1 tvg-id="CasaItalia53.it" tvg-chno="53",Casa Italia 53
 https://ovp-live.akamaized.net/ac115_live/canale3.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="RaiStoria.it" tvg-chno="54" group-title="EDUCATION",Rai Storia
-http://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746990&output=23
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746990&output=23
 #EXTINF:-1 tvg-id="MediasetExtra.it" tvg-chno="55",Mediaset Extra
 https://live02-seg.msf.cdn.mediaset.net/live/ch-kq/kq-clr.isml/index.m3u8
 #EXTINF:-1 tvg-id="HGTV.it" tvg-chno="56",HGTV
-https://d1tidto9vz737l.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-joaw4f4kh2en1/HGTV_IT.m3u8
-#EXTINF:-1 tvg-id="RaiScuola.it" tvg-chno="57" group-title="EDUCATION",Rai Scuola
-http://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=747011&output=23
+https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/HGTV/CMAF/index.m3u8
+#EXTINF:-1 tvg-id="RaiScuola.it" tvg-chno="57" group-title="EDUCATION",Rai Italiana
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=747011&output=23
 #EXTINF:-1 tvg-id="RaiSport.it" tvg-chno="58" group-title="SPORTS",Rai Sport
-http://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=358025&output=23
-#EXTINF:-1 tvg-id="MotorTrend.it" tvg-chno="59",Motor Trend
-https://d205m6k582pec4.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-asg5puyzdtnqu/Motortrend_IT.m3u8
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=358025&output=23
+#EXTINF:-1 tvg-id="MotorTrend.it" tvg-chno="59",Discovery Turbo
+https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/TURBO/CMAF/index.m3u8
 #EXTINF:-1 tvg-id="Sportitalia.it" tvg-chno="60" group-title="SPORTS",Sportitalia
 https://distribution.sportitalialive.it/sportitalia/sihd_abr2/playlist.m3u8
-#EXTINF:-1 tvg-id="il61.it" tvg-chno="61",il61
+#EXTINF:-1 tvg-id="clubtv.it" tvg-chno="61",Club TV
 https://5a1178b42cc03.streamlock.net/travel/travel/playlist.m3u8
 #EXTINF:-1 tvg-id="DonnaTV.it" tvg-chno="62",Donna TV
-https://streaming.softwarecreation.it/DonnaTv/DonnaTv/playlist.m3u8
+https://5f11919dca3bd.streamlock.net/donnatv/_definst_/donnatv/playlist.m3u8
+#EXTINF:-1 tvg-id="IlSole24ORETV.it" tvg-chno="63",IlSole24ORE TV
+https://760869f771b04ca8a1e4daa89dd6da3e.msvdn.net/live/S88650405/33lZG4owunfW/playlist.m3u8
 #EXTINF:-1 tvg-id="SuperTennis.it" tvg-chno="64" group-title="SPORTS",SuperTennis
 https://live-embed.supertennix.hiway.media/restreamer/supertennix_client/gpu-a-c0-16/restreamer/outgest/aa3673f1-e178-44a9-a947-ef41db73211a/manifest.m3u8
 #EXTINF:-1 tvg-id="AlmaTV.it" tvg-chno="65" group-title="LIFE_STYLE",Alma Tv
-https://streaming.softwarecreation.it/AlmaTv/AlmaTv/playlist.m3u8
+https://5f11919dca3bd.streamlock.net/almatv/_definst_/almatv/playlist.m3u8
 #EXTINF:-1 tvg-id="Radio105TV.it" tvg-chno="66" group-title="MUSIC",Radio 105 TV
 https://live02-seg.msr.cdn.mediaset.net/live/ch-ec/ec-clr.isml/index.m3u8
 #EXTINF:-1 tvg-id="R101TV.it" tvg-chno="67" group-title="MUSIC",R101 TV
@@ -118,37 +120,31 @@ https://radioitaliatv.akamaized.net/hls/live/2093117/RadioitaliaTV/master.m3u8
 #EXTINF:-1 tvg-id="Canale122.it" tvg-chno="122",Canale 122
 https://router.xdevel.com/video0s975363-69/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="Telecampione.it" tvg-chno="138",Telecampione
-https://5f22d76e220e1.streamlock.net/telecampione/telecampione/playlist.m3u8
+https://64b16f23efbee.streamlock.net/telecampione/telecampione/playlist.m3u8
 #EXTINF:-1 tvg-id="TelePadrePio.it" tvg-chno="145",Padre Pio TV
 https://600f07e114306.streamlock.net/PadrePioTV/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="EQUTV.it" tvg-chno="151",EQUtv
-https://ippicabetflag-live.morescreens.com/IPPICA_1_003/playlist.m3u8
 #EXTINF:-1 tvg-id="KissKissTV.it" tvg-chno="158" group-title="MUSIC",Kiss Kiss TV
 https://kk.fluid.stream/KKMulti/smil:KissKissTV.smil/playlist.m3u8?FLID=1
-#EXTINF:-1 tvg-id="Odeon24.it" tvg-chno="163",Odeon 24
-https://streaming.softwarecreation.it/Odeon/Odeon/playlist.m3u8
+#EXTINF:-1 tvg-id="Odeon.it" tvg-chno="163",Odeon
+https://5f11919dca3bd.streamlock.net/odeonjump/_definst_/odeonjump/playlist.m3u8
 #EXTINF:-1 tvg-id="ParoleDiVita.org" tvg-chno="245",paroledivita.org
-https://64b16f23efbee.streamlock.net/paroledivita/paroledivita/playlist.m3u8
+https://stream.paroledivita.org/paroledivita.m3u8
 #EXTINF:-1 tvg-id="Radio24.it" tvg-chno="246" group-title="NEWS",Radio 24
 https://ilsole24ore-radiovisual.akamaized.net/hls/live/2035302/persidera/master.m3u8
 #EXTINF:-1 tvg-id="TCI.it" tvg-chno="248",TCI
-https://cdn.jwplayer.com/live/broadcast/NXTAdMkM.m3u8
+https://cdn.jwplayer.com/live/broadcast/o3Pk48yb.m3u8
 #EXTINF:-1 tvg-id="VirginRadioTV.it" tvg-chno="257" group-title="MUSIC",Virgin Radio TV
 https://live02-seg.msr.cdn.mediaset.net/live/ch-ew/ew-clr.isml/index.m3u8
 #EXTINF:-1 tvg-id="RadioFreccia.it" tvg-chno="258" group-title="MUSIC",Radio Freccia
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/0tuSetc8UFkF/playlist_video.m3u8
 #EXTINF:-1 tvg-id="BIKE.it" tvg-chno="259",Bike
-https://stream.prod-01.milano.nxmedge.net/argocdn/bikechannel/video.m3u8
+https://018e1901ad234f04ae16388eda6778e5.msvdn.net/live/S94763187/reFXDHQfBndw/playlist.m3u8
 #EXTINF:-1 tvg-id="GamberoRosso.it" tvg-chno="257",Gambero Rosso
 https://www.dailymotion.com/cdn/live/video/x9us6y4.m3u8?sec=znapDBnGZ4vUPyUrfKmXYA
-#EXTINF:-1 tvg-id="Byoblu.it" tvg-chno="262",Byoblu
-https://09bd1346f7a44cc9ac230cc1cb22ca4f.msvdn.net/live/S39249178/EnTK3KeeN1Eg/playlist.m3u8
 #EXTINF:-1 tvg-id="radiozeta.it" tvg-chno="266" group-title="MUSIC",Radio Zeta TV
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S9346184/XEx1LqlYbNic/playlist_video.m3u8
 #EXTINF:-1 tvg-id="RDS.it" tvg-chno="265" group-title="MUSIC",RDS Social TV
 https://stream.rdstv.radio/out/v1/ec85f72b87f04555aa41d616d5be41dc/index.m3u8
-#EXTINF:-1 tvg-id="SMtv.it" tvg-chno="831",RTV San Marino
-https://d2hrvno5bw6tg2.cloudfront.net/smrtv-ch01/_definst_/smil:ch-01.smil/chunklist_b2192000_slita.m3u8
 #EXTINF:-1 tvg-id="CanaleItalia.it",Canale Italia
 https://ovp-live.akamaized.net/ac115_live/canale1.smil/playlist.m3u8
 #EXTINF:-1,CafeTV24
